@@ -1,0 +1,32 @@
+{
+  "search.exclude": {
+    "**/node_modules/**": true,
+    "**/bower_components/**": true,
+    "**/build/**": true,
+    "**/build_*/**": true,
+    "**/dist/**": true,
+    "**/out/**": true,
+    "**/target/**": true,
+    "**/.venv/**": true,
+    "**/__pycache__/**": true,
+    "**/managed_components/**": true,
+    "**/.agent/memory/archive/**": true,
+    "**/.agent/memory/backups/**": true
+  },
+  "files.watcherExclude": {
+    "**/.git/objects/**": true,
+    "**/.git/subtree-cache/**": true,
+    "**/node_modules/**": true,
+    "**/build/**": true,
+    "**/build_*/**": true,
+    "**/dist/**": true,
+    "**/out/**": true,
+    "**/target/**": true,
+    "**/.venv/**": true,
+    "**/__pycache__/**": true,
+    "**/managed_components/**": true,
+    "**/.agent/memory/backups/**": true
+  },
+  "git.autofetch": false,
+  "git.autoRepositoryDetection": "openEditors"
+}

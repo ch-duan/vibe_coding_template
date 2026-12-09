@@ -39,7 +39,7 @@
 - **要求**：数值宏定义应使用括号包裹参数（如 `#define SQUARE(x) ((x)*(x))`）。
 
 ## 8. 头文件保护 (Header Guards)
-- **方式**：标准 `#ifdef` / `#define` 方式
+- **方式**：标准 `#ifndef` / `#define` 方式
 - **示例**：
   ```cpp
   #ifndef MY_CLASS_H
